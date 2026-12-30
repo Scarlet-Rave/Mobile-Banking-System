@@ -8,7 +8,7 @@ No installation or account is required, and your changes stay in your browser.
 
 Choose a person, enter an amount and slide the kite to send it. Then open the other account to see the money arrive. The website opens with sample data, so you can try it immediately.
 
-> Improved version, built in 2026. The original was an undergraduate group project completed in 2023.
+> Improved version, built in 2026. The original was an Undergraduate group project completed in 2023.
 
 ## Screenshots
 
