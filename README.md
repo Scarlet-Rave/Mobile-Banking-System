@@ -54,7 +54,7 @@ The first version was a C++ program that ran in a text window. It offered regist
 
 ## Project structure
 
-| To change | Go to |
+| Section | File Location |
 | --- | --- |
 | Colours and layout | `css/app.css` |
 | Banking rules and limits | `js/rules.js` |
